@@ -15,7 +15,7 @@ from pydantic import EmailStr, HttpUrl, SecretStr
 from ._types import ErrorResponse
 
 LOGGER: Logger = getLogger("AsyncShipStation")
-VERSION: Final[str] = "0.2.2.0"
+VERSION: Final[str] = "0.2.2.1"
 T = TypeVar("T")
 
 HTTPMethods = Literal["GET", "POST", "PUT", "DELETE", "PATCH", "HEAD", "OPTIONS"]
