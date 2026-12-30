@@ -150,6 +150,8 @@ from .stores import (
     StorePortal,
     V1MarketPlace,
     V1Store,
+    V1StoreRefreshResponse,
+    V1StoreRefreshStatus,
 )
 from .tags import (
     TagCreateResponse,
@@ -194,6 +196,8 @@ __all__ = (
     "StorePortal",
     "V1MarketPlace",
     "V1Store",
+    "V1StoreRefreshResponse",
+    "V1StoreRefreshStatus",
     # Webhooks
     "Header",
     "Webhook",
