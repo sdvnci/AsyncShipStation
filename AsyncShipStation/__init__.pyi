@@ -139,6 +139,8 @@ from .shipments import ShipmentStatuses as ShipmentStatuses
 from .stores import StorePortal as StorePortal
 from .stores import V1MarketPlace as V1MarketPlace
 from .stores import V1Store as V1Store
+from .stores import V1StoreRefreshResponse as V1StoreRefreshResponse
+from .stores import V1StoreRefreshStatus as V1StoreRefreshStatus
 from .tags import TagCreateResponse as TagCreateResponse
 from .tags import TagDeleteResponse as TagDeleteResponse
 from .tags import TagInfo as TagInfo
@@ -171,6 +173,8 @@ __all__ = (
     "StorePortal",
     "V1MarketPlace",
     "V1Store",
+    "V1StoreRefreshResponse",
+    "V1StoreRefreshStatus",
     "Header",
     "Webhook",
     "WebhookEventValues",
