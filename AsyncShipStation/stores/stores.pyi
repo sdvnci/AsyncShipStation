@@ -1,7 +1,12 @@
 from typing import List
 
 from ..common import ErrorResponse, ShipStationClient, ShipStationConnection
-from ._types import V1MarketPlace, V1Store
+from ._types import (
+    V1MarketPlace,
+    V1Store,
+    V1StoreRefreshResponse,
+    V1StoreRefreshStatus,
+)
 
 class StorePortal(ShipStationClient):
     @classmethod
@@ -18,3 +23,18 @@ class StorePortal(ShipStationClient):
         connection: ShipStationConnection,
         identity: bool = False,
     ) -> tuple[int, ErrorResponse | List[V1MarketPlace]]: ...
+    @classmethod
+    async def refresh_status(
+        cls: type["StorePortal"],
+        connection: ShipStationConnection,
+        storeId: int,
+        identity: bool = False,
+    ) -> tuple[int, ErrorResponse | V1StoreRefreshStatus]: ...
+    @classmethod
+    async def refresh(
+        cls: type["StorePortal"],
+        connection: ShipStationConnection,
+        storeId: int,
+        refreshDate: str | None = None,
+        identity: bool = False,
+    ) -> tuple[int, ErrorResponse | V1StoreRefreshResponse]: ...
